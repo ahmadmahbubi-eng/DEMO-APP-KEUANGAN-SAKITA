@@ -1,0 +1,6 @@
+{
+  "name": "SAKITA FINANCE — Smart School Financial Management System",
+  "description": "Sistem Manajemen Keuangan Sekolah, Madrasah, dan Pondok Pesantren yang tertib, transparan, dan terintegrasi. Developed by SEKOLAH AI KITA (SAKITA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
